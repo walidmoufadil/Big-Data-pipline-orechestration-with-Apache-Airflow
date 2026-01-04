@@ -1,0 +1,34 @@
+[2026-01-03T18:46:45.509+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:46:45.521+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:46:45.521+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-03T18:46:45.536+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): validate> on 2026-01-02 00:00:00+00:00
+[2026-01-03T18:46:45.541+0000] {standard_task_runner.py:60} INFO - Started process 212 to run task
+[2026-01-03T18:46:45.545+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bigdata_pipeline_complete', 'validate', 'scheduled__2026-01-02T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bigdata_pipeline.py', '--cfg-path', '/tmp/tmpm10i9pdp']
+[2026-01-03T18:46:45.549+0000] {standard_task_runner.py:88} INFO - Job 3: Subtask validate
+[2026-01-03T18:46:45.611+0000] {task_command.py:423} INFO - Running <TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [running]> on host 6f5f122f8bf9
+[2026-01-03T18:46:45.706+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bigdata_pipeline_complete' AIRFLOW_CTX_TASK_ID='validate' AIRFLOW_CTX_EXECUTION_DATE='2026-01-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-02T00:00:00+00:00'
+[2026-01-03T18:46:45.708+0000] {logging_mixin.py:188} INFO - ✅ Data validation passed!
+[2026-01-03T18:46:45.708+0000] {logging_mixin.py:188} INFO -    - Total records validated: 8
+[2026-01-03T18:46:45.709+0000] {logging_mixin.py:188} INFO -    - All required columns present
+[2026-01-03T18:46:45.709+0000] {logging_mixin.py:188} INFO -    - All data types valid
+[2026-01-03T18:46:45.709+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-01-03T18:46:45.723+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bigdata_pipeline_complete, task_id=validate, execution_date=20260102T000000, start_date=20260103T184645, end_date=20260103T184645
+[2026-01-03T18:46:45.758+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-03T18:46:45.792+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-03T18:54:20.238+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:54:20.250+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:54:20.250+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-03T18:54:20.265+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): validate> on 2026-01-02 00:00:00+00:00
+[2026-01-03T18:54:20.271+0000] {standard_task_runner.py:60} INFO - Started process 201 to run task
+[2026-01-03T18:54:20.275+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bigdata_pipeline_complete', 'validate', 'scheduled__2026-01-02T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bigdata_pipeline.py', '--cfg-path', '/tmp/tmprb5n72mq']
+[2026-01-03T18:54:20.277+0000] {standard_task_runner.py:88} INFO - Job 3: Subtask validate
+[2026-01-03T18:54:20.332+0000] {task_command.py:423} INFO - Running <TaskInstance: bigdata_pipeline_complete.validate scheduled__2026-01-02T00:00:00+00:00 [running]> on host adec34d2e74c
+[2026-01-03T18:54:20.435+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bigdata_pipeline_complete' AIRFLOW_CTX_TASK_ID='validate' AIRFLOW_CTX_EXECUTION_DATE='2026-01-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-02T00:00:00+00:00'
+[2026-01-03T18:54:20.437+0000] {logging_mixin.py:188} INFO - ✅ Data validation passed!
+[2026-01-03T18:54:20.438+0000] {logging_mixin.py:188} INFO -    - Total records validated: 8
+[2026-01-03T18:54:20.438+0000] {logging_mixin.py:188} INFO -    - All required columns present
+[2026-01-03T18:54:20.439+0000] {logging_mixin.py:188} INFO -    - All data types valid
+[2026-01-03T18:54:20.439+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-01-03T18:54:20.454+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bigdata_pipeline_complete, task_id=validate, execution_date=20260102T000000, start_date=20260103T185420, end_date=20260103T185420
+[2026-01-03T18:54:20.487+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-03T18:54:20.519+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

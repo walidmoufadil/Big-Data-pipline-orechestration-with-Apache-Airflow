@@ -1,0 +1,18 @@
+[2026-01-03T18:57:25.401+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.load_lakehouse manual__2026-01-03T18:57:20.904300+00:00 [queued]>
+[2026-01-03T18:57:25.412+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.load_lakehouse manual__2026-01-03T18:57:20.904300+00:00 [queued]>
+[2026-01-03T18:57:25.412+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-03T18:57:25.428+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): load_lakehouse> on 2026-01-03 18:57:20.904300+00:00
+[2026-01-03T18:57:25.434+0000] {standard_task_runner.py:60} INFO - Started process 255 to run task
+[2026-01-03T18:57:25.438+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bigdata_pipeline_complete', 'load_lakehouse', 'manual__2026-01-03T18:57:20.904300+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/bigdata_pipeline.py', '--cfg-path', '/tmp/tmp3c5jgkan']
+[2026-01-03T18:57:25.441+0000] {standard_task_runner.py:88} INFO - Job 15: Subtask load_lakehouse
+[2026-01-03T18:57:25.493+0000] {task_command.py:423} INFO - Running <TaskInstance: bigdata_pipeline_complete.load_lakehouse manual__2026-01-03T18:57:20.904300+00:00 [running]> on host adec34d2e74c
+[2026-01-03T18:57:25.591+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bigdata_pipeline_complete' AIRFLOW_CTX_TASK_ID='load_lakehouse' AIRFLOW_CTX_EXECUTION_DATE='2026-01-03T18:57:20.904300+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-03T18:57:20.904300+00:00'
+[2026-01-03T18:57:25.595+0000] {logging_mixin.py:188} INFO - ✅ Data loaded to Lakehouse (CURATED zone)!
+[2026-01-03T18:57:25.595+0000] {logging_mixin.py:188} INFO -    - Created: sales_curated.csv
+[2026-01-03T18:57:25.596+0000] {logging_mixin.py:188} INFO -    - Created: sales_by_client.csv
+[2026-01-03T18:57:25.596+0000] {logging_mixin.py:188} INFO -    - Created: sales_by_category.csv
+[2026-01-03T18:57:25.596+0000] {logging_mixin.py:188} INFO -    - Created: daily_sales.csv
+[2026-01-03T18:57:25.596+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-01-03T18:57:25.609+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bigdata_pipeline_complete, task_id=load_lakehouse, execution_date=20260103T185720, start_date=20260103T185725, end_date=20260103T185725
+[2026-01-03T18:57:25.650+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-03T18:57:25.677+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

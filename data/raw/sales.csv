@@ -1,0 +1,9 @@
+client_id,client_name,amount,product,date
+C001,Alice,100.5,Laptop,2024-01-15
+C002,Bob,200.75,Phone,2024-01-15
+C001,Alice,150.25,Tablet,2024-01-16
+C003,Charlie,300.0,Monitor,2024-01-16
+C002,Bob,75.5,Keyboard,2024-01-17
+C004,Diana,450.0,Laptop,2024-01-17
+C003,Charlie,125.75,Mouse,2024-01-18
+C001,Alice,550.0,Desktop,2024-01-18

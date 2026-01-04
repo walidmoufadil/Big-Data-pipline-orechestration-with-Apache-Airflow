@@ -1,0 +1,6 @@
+{
+  "ingestion_time": "2026-01-03T18:57:22.490425",
+  "source": "simulated_sales_system",
+  "record_count": 8,
+  "file_path": "/opt/airflow/data/raw/sales.csv"
+}

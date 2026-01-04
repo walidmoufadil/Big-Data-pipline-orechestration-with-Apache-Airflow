@@ -1,0 +1,9 @@
+client_id,client_name,amount,product,date,amount_with_tax,category,processed_at
+C001,Alice,100.5,Laptop,2024-01-15,120.6,Electronics,2026-01-03T18:57:24.334992
+C002,Bob,200.75,Phone,2024-01-15,240.9,Electronics,2026-01-03T18:57:24.335015
+C001,Alice,150.25,Tablet,2024-01-16,180.3,Electronics,2026-01-03T18:57:24.335030
+C003,Charlie,300.0,Monitor,2024-01-16,360.0,Electronics,2026-01-03T18:57:24.335049
+C002,Bob,75.5,Keyboard,2024-01-17,90.6,Accessories,2026-01-03T18:57:24.335062
+C004,Diana,450.0,Laptop,2024-01-17,540.0,Electronics,2026-01-03T18:57:24.335069
+C003,Charlie,125.75,Mouse,2024-01-18,150.9,Accessories,2026-01-03T18:57:24.335075
+C001,Alice,550.0,Desktop,2024-01-18,660.0,Electronics,2026-01-03T18:57:24.335080

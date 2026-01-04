@@ -1,0 +1,70 @@
+[2026-01-03T18:46:47.943+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:46:47.956+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:46:47.957+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-03T18:46:47.977+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): analytics> on 2026-01-02 00:00:00+00:00
+[2026-01-03T18:46:47.984+0000] {standard_task_runner.py:60} INFO - Started process 221 to run task
+[2026-01-03T18:46:47.990+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bigdata_pipeline_complete', 'analytics', 'scheduled__2026-01-02T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/bigdata_pipeline.py', '--cfg-path', '/tmp/tmp9zolb8mo']
+[2026-01-03T18:46:47.993+0000] {standard_task_runner.py:88} INFO - Job 6: Subtask analytics
+[2026-01-03T18:46:48.059+0000] {task_command.py:423} INFO - Running <TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [running]> on host 6f5f122f8bf9
+[2026-01-03T18:46:48.170+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bigdata_pipeline_complete' AIRFLOW_CTX_TASK_ID='analytics' AIRFLOW_CTX_EXECUTION_DATE='2026-01-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-02T00:00:00+00:00'
+[2026-01-03T18:46:48.173+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:46:48.173+0000] {logging_mixin.py:188} INFO - 🎉 Big Data Pipeline Complete!
+[2026-01-03T18:46:48.174+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:46:48.174+0000] {logging_mixin.py:188} INFO - 📊 Data Assets Ready for Analytics:
+[2026-01-03T18:46:48.175+0000] {logging_mixin.py:188} INFO - ----------------------------------------
+[2026-01-03T18:46:48.175+0000] {logging_mixin.py:188} INFO -    📁 daily_sales.csv
+[2026-01-03T18:46:48.176+0000] {logging_mixin.py:188} INFO -       - Size: 119 bytes
+[2026-01-03T18:46:48.176+0000] {logging_mixin.py:188} INFO -       - Records: 4
+[2026-01-03T18:46:48.176+0000] {logging_mixin.py:188} INFO -    📁 sales_by_category.csv
+[2026-01-03T18:46:48.177+0000] {logging_mixin.py:188} INFO -       - Size: 107 bytes
+[2026-01-03T18:46:48.177+0000] {logging_mixin.py:188} INFO -       - Records: 2
+[2026-01-03T18:46:48.177+0000] {logging_mixin.py:188} INFO -    📁 sales_by_client.csv
+[2026-01-03T18:46:48.177+0000] {logging_mixin.py:188} INFO -       - Size: 110 bytes
+[2026-01-03T18:46:48.178+0000] {logging_mixin.py:188} INFO -       - Records: 4
+[2026-01-03T18:46:48.178+0000] {logging_mixin.py:188} INFO -    📁 sales_curated.csv
+[2026-01-03T18:46:48.178+0000] {logging_mixin.py:188} INFO -       - Size: 732 bytes
+[2026-01-03T18:46:48.179+0000] {logging_mixin.py:188} INFO -       - Records: 8
+[2026-01-03T18:46:48.179+0000] {logging_mixin.py:188} INFO - 🔗 Next Steps:
+[2026-01-03T18:46:48.180+0000] {logging_mixin.py:188} INFO -    - Connect to BI tools (Tableau, Power BI, Superset)
+[2026-01-03T18:46:48.180+0000] {logging_mixin.py:188} INFO -    - Feed data to ML pipelines
+[2026-01-03T18:46:48.180+0000] {logging_mixin.py:188} INFO -    - Build real-time dashboards
+[2026-01-03T18:46:48.181+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:46:48.181+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-01-03T18:46:48.196+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bigdata_pipeline_complete, task_id=analytics, execution_date=20260102T000000, start_date=20260103T184647, end_date=20260103T184648
+[2026-01-03T18:46:48.241+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-03T18:46:48.265+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-03T18:54:24.025+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:54:24.038+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [queued]>
+[2026-01-03T18:54:24.039+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-03T18:54:24.054+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): analytics> on 2026-01-02 00:00:00+00:00
+[2026-01-03T18:54:24.060+0000] {standard_task_runner.py:60} INFO - Started process 207 to run task
+[2026-01-03T18:54:24.064+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bigdata_pipeline_complete', 'analytics', 'scheduled__2026-01-02T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/bigdata_pipeline.py', '--cfg-path', '/tmp/tmp73v062vx']
+[2026-01-03T18:54:24.066+0000] {standard_task_runner.py:88} INFO - Job 6: Subtask analytics
+[2026-01-03T18:54:24.119+0000] {task_command.py:423} INFO - Running <TaskInstance: bigdata_pipeline_complete.analytics scheduled__2026-01-02T00:00:00+00:00 [running]> on host adec34d2e74c
+[2026-01-03T18:54:24.207+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bigdata_pipeline_complete' AIRFLOW_CTX_TASK_ID='analytics' AIRFLOW_CTX_EXECUTION_DATE='2026-01-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-02T00:00:00+00:00'
+[2026-01-03T18:54:24.209+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:54:24.209+0000] {logging_mixin.py:188} INFO - 🎉 Big Data Pipeline Complete!
+[2026-01-03T18:54:24.209+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:54:24.210+0000] {logging_mixin.py:188} INFO - 📊 Data Assets Ready for Analytics:
+[2026-01-03T18:54:24.210+0000] {logging_mixin.py:188} INFO - ----------------------------------------
+[2026-01-03T18:54:24.210+0000] {logging_mixin.py:188} INFO -    📁 daily_sales.csv
+[2026-01-03T18:54:24.211+0000] {logging_mixin.py:188} INFO -       - Size: 119 bytes
+[2026-01-03T18:54:24.211+0000] {logging_mixin.py:188} INFO -       - Records: 4
+[2026-01-03T18:54:24.211+0000] {logging_mixin.py:188} INFO -    📁 sales_by_category.csv
+[2026-01-03T18:54:24.212+0000] {logging_mixin.py:188} INFO -       - Size: 107 bytes
+[2026-01-03T18:54:24.212+0000] {logging_mixin.py:188} INFO -       - Records: 2
+[2026-01-03T18:54:24.212+0000] {logging_mixin.py:188} INFO -    📁 sales_by_client.csv
+[2026-01-03T18:54:24.212+0000] {logging_mixin.py:188} INFO -       - Size: 110 bytes
+[2026-01-03T18:54:24.213+0000] {logging_mixin.py:188} INFO -       - Records: 4
+[2026-01-03T18:54:24.213+0000] {logging_mixin.py:188} INFO -    📁 sales_curated.csv
+[2026-01-03T18:54:24.213+0000] {logging_mixin.py:188} INFO -       - Size: 732 bytes
+[2026-01-03T18:54:24.213+0000] {logging_mixin.py:188} INFO -       - Records: 8
+[2026-01-03T18:54:24.214+0000] {logging_mixin.py:188} INFO - 🔗 Next Steps:
+[2026-01-03T18:54:24.214+0000] {logging_mixin.py:188} INFO -    - Connect to BI tools (Tableau, Power BI, Superset)
+[2026-01-03T18:54:24.214+0000] {logging_mixin.py:188} INFO -    - Feed data to ML pipelines
+[2026-01-03T18:54:24.214+0000] {logging_mixin.py:188} INFO -    - Build real-time dashboards
+[2026-01-03T18:54:24.215+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-01-03T18:54:24.215+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-01-03T18:54:24.227+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bigdata_pipeline_complete, task_id=analytics, execution_date=20260102T000000, start_date=20260103T185424, end_date=20260103T185424
+[2026-01-03T18:54:24.276+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-03T18:54:24.296+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
